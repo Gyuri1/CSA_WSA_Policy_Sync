@@ -479,4 +479,10 @@ grep -E "^(def|class) " csa_wsa_sync_*.py | sort | uniq -d   # must print nothin
 
 Released under the [MIT License](LICENSE).
 
-Cisco, Cisco Secure Access and Cisco Secure Web Appliance are trademarks of Cisco Systems, Inc. This project is not affiliated with or endorsed by Cisco.
+Cisco, Cisco Secure Access and Cisco Secure Web Appliance are trademarks of Cisco Systems, Inc. 
+
+This project is not affiliated with or endorsed by Cisco.
+
+This is just an example project and code, there is NO official support for it! 
+
+
